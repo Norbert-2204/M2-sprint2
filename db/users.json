@@ -1,10 +1,16 @@
 [
-    {
-      "id": "admin001",
-      "username": "admin",
-      "password": "admin123",
-      "role": "admin",
-      "balance": 10000
-    }
-  ]
-  
+  {
+    "id": "admin001",
+    "username": "admin",
+    "password": "admin123",
+    "role": "admin",
+    "balance": 100000
+  },
+  {
+    "id": "80f58963-7ed4-465b-a469-92e5bbc83103",
+    "username": "Marek",
+    "password": "qwerty",
+    "role": "user",
+    "balance": 131000
+  }
+]

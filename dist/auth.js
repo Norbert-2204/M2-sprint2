@@ -1,15 +1,9 @@
 "use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.parseCookies = exports.setAuthCookie = exports.getUserFromToken = exports.generateToken = void 0;
-function generateToken(userId) {
-}
-exports.generateToken = generateToken;
-function getUserFromToken(token) {
-}
-exports.getUserFromToken = getUserFromToken;
-function setAuthCookie(res, token) {
-}
-exports.setAuthCookie = setAuthCookie;
-function parseCookies(req) {
-}
-exports.parseCookies = parseCookies;
+// export function generateToken(userId: string): string {
+// }
+// export function getUserFromToken(token: string): User | null {
+// }
+// export function setAuthCookie(res: ServerResponse, token: string) {
+// }
+// export function parseCookies(req: IncomingMessage): Record<string, string> {
+// }

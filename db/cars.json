@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "1",
+    "model": "E30",
+    "price": 30000,
+    "ownerId": ""
+  },
+  {
+    "id": "2",
+    "model": "Rapid",
+    "price": 16000,
+    "ownerId": ""
+  },
+  {
+    "id": "3",
+    "model": "A4",
+    "price": 43000,
+    "ownerId": ""
+  },
+  {
+    "id": "4",
+    "model": "Panda",
+    "price": 11000,
+    "ownerId": ""
+  },
+  {
+    "id": "5",
+    "model": "Kona",
+    "price": 130000,
+    "ownerId": ""
+  },
+  {
+    "id": "6",
+    "model": "i30",
+    "price": 22222,
+    "ownerId": ""
+  },
+  {
+    "id": "7",
+    "model": "fabia",
+    "price": 5000,
+    "ownerId": ""
+  },
+  {
+    "id": "8",
+    "model": "yaris",
+    "price": 50004,
+    "ownerId": ""
+  }
+]
